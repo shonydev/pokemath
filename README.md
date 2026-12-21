@@ -2,6 +2,10 @@
 
 Una Pokédex interactiva de funciones matemáticas. Explorá familias, observá sus gráficas y modificá parámetros en un laboratorio visual.
 
+## Aplicación
+
+👉 **[Abrir PokéMath](https://shonydev.github.io/pokemath/)**
+
 ## Desarrollo
 
 ```bash
@@ -15,4 +19,4 @@ npm run dev
 npm run build
 ```
 
-La aplicación se publica en GitHub Pages mediante GitHub Actions en `https://shonydev.github.io/pokemath/`.
+La aplicación se publica en GitHub Pages mediante GitHub Actions.
