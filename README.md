@@ -15,7 +15,6 @@ Las funciones están organizadas en generaciones según su familia matemática. 
 2. Lineal — f(x) = ax
 3. Afín — f(x) = ax + b
 4. Constante — f(x) = c
-5. Proporcionalidad inversa — f(x) = a / x
 
 ### GX-02 · Cuadráticas y polinómicas
 6. Cuadrática — f(x) = ax² + bx + c
@@ -32,36 +31,37 @@ Las funciones están organizadas en generaciones según su familia matemática. 
 ### GX-04 · Racionales
 14. Inversa simple — f(x) = 1 / x
 15. Racional — f(x) = P(x) / Q(x)
-16. Homográfica — f(x) = (ax + b) / (cx + d)
+16. Homográfica — f(x) = (ax + b) / (x + 1)
+17. Proporcionalidad inversa — f(x) = a / x
 
 ### GX-05 · Exponenciales y logarítmicas
-17. Exponencial — f(x) = aˣ
-18. Exponencial general — f(x) = c · aˣ
-19. Exponencial natural — f(x) = eˣ
-20. Logarítmica — f(x) = logₐ(x)
-21. Logaritmo natural — f(x) = ln(x)
+18. Exponencial — f(x) = aˣ
+19. Exponencial general — f(x) = c · aˣ
+20. Exponencial natural — f(x) = eˣ
+21. Logarítmica — f(x) = logₐ(x)
+22. Logaritmo natural — f(x) = ln(x)
 
 ### GX-06 · Trigonométricas
-22. Seno — f(x) = sen(x)
-23. Coseno — f(x) = cos(x)
-24. Tangente — f(x) = tan(x)
-25. Cotangente — f(x) = cot(x)
-26. Secante — f(x) = sec(x)
-27. Cosecante — f(x) = csc(x)
+23. Seno — f(x) = sen(x)
+24. Coseno — f(x) = cos(x)
+25. Tangente — f(x) = tan(x)
+26. Cotangente — f(x) = cot(x)
+27. Secante — f(x) = sec(x)
+28. Cosecante — f(x) = csc(x)
 
 ### GX-07 · Trigonométricas inversas
-28. Arcoseno — f(x) = arcsen(x)
-29. Arcocoseno — f(x) = arccos(x)
-30. Arcotangente — f(x) = arctan(x)
+29. Arcoseno — f(x) = arcsen(x)
+30. Arcocoseno — f(x) = arccos(x)
+31. Arcotangente — f(x) = arctan(x)
 
 ### GX-08 · Especiales
-31. Escalón — f(x) = ⌊x⌋
-32. Techo — f(x) = ⌈x⌉
-33. Signo — f(x) = sgn(x)
-34. Parte fraccionaria — f(x) = x − ⌊x⌋
-35. Definida por tramos — depende del intervalo
-36. Gaussiana — f(x) = e^(−x²)
-37. Logística — f(x) = 1 / (1 + e^(−x))
+32. Escalón — f(x) = ⌊x⌋
+33. Techo — f(x) = ⌈x⌉
+34. Signo — f(x) = sgn(x)
+35. Parte fraccionaria — f(x) = x − ⌊x⌋
+36. Definida por tramos — depende del intervalo
+37. Gaussiana — f(x) = e^(−x²)
+38. Logística — f(x) = 1 / (1 + e^(−x))
 
 **Total: 37 funciones en 8 generaciones.**
 
