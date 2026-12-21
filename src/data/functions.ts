@@ -1,0 +1,5 @@
+export type Kind='affine'|'quadratic'|'exponential'
+export const functions=[
+{id:1,kind:'affine' as Kind,name:'Lineal',family:'Afín',formula:'f(x) = ax + b',description:'Su variación es constante: por cada unidad que cambia x, y cambia siempre lo mismo.',a:2,b:3,color:'#a3e635',traits:['Pendiente constante','Crecimiento uniforme','Una recta']},
+{id:2,kind:'quadratic' as Kind,name:'Cuadrática',family:'Polinómica',formula:'f(x) = ax² + bx + 1',description:'Su gráfica es una parábola. Puede tener un máximo o un mínimo.',a:1,b:-2,color:'#fb923c',traits:['Grado 2','Vértice','Concavidad']},
+{id:3,kind:'exponential' as Kind,name:'Exponencial',family:'Exponencial',formula:'f(x) = a · bˣ',description:'La variable aparece en el exponente: su crecimiento puede acelerarse.',a:1,b:2,color:'#38bdf8',traits:['Base positiva','Crecimiento multiplicativo','Asíntota horizontal']}];
