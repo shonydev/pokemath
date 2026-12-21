@@ -1,5 +1,4 @@
 import {useEffect,useRef} from 'react'
 import JXG from 'jsxgraph'
-import 'jsxgraph/distrib/jsxgraph.css'
 import type {Kind} from '../data/functions'
 export default function Graph({a,b,color,kind}:{a:number;b:number;color:string;kind:Kind}){const host=useRef<HTMLDivElement>(null);useEffect(()=>{if(!host.current)return;const board=JXG.JSXGraph.initBoard(host.current,{boundingbox:[-6,12,6,-6],axis:true,showCopyright:false,showNavigation:false,pan:{enabled:true},zoom:{wheel:true}});const fn=kind==='quadratic'?(x:number)=>a*x*x+b*x+1:kind==='exponential'?(x:number)=>a*Math.pow(b,x):(x:number)=>a*x+b;board.create('functiongraph',[fn],{strokeColor:color,strokeWidth:3,highlight:false});return()=>JXG.JSXGraph.freeBoard(board)},[a,b,color,kind]);return <div ref={host} className="jxgbox graph-board" aria-label="Gráfica interactiva"/>}
